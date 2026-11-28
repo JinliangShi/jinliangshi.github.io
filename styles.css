@@ -556,6 +556,19 @@ h3 {
   font-size: 0.92rem;
 }
 
+.publication-note {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0 0 16px;
+}
+
+.corresponding-author {
+  font-size: 0.75em;
+  font-weight: 700;
+  line-height: 0;
+  vertical-align: super;
+}
+
 .publication-list {
   display: grid;
   gap: 22px;
