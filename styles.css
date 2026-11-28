@@ -556,10 +556,19 @@ h3 {
   font-size: 0.92rem;
 }
 
+.publications-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+}
+
 .publication-note {
   color: var(--muted);
   font-size: 0.9rem;
-  margin: 0 0 16px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.5;
 }
 
 .corresponding-author {
